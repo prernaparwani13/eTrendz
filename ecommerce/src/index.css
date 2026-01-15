@@ -1,0 +1,94 @@
+/* Tailwind v4 entry */
+@import "tailwindcss";
+
+@layer base {
+  body {
+    /* Using a very light slate tint to make the vibrant colors pop */
+    @apply bg-[##f8fafc] text-slate-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* 1. The Main Animated Background (Mesh Style) */
+/* Uses soft mint, baby blue, and light rose */
+.multicolor-bg {
+  background: linear-gradient(-45deg, #e0f2fe, #f0fdf4, #faf5ff, #fff1f2);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 2. Modern Glass Navbar */
+/* Perfect for placing a logo over; it keeps the UI feeling "airy" */
+.gradient-navbar {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  @apply sticky top-0 z-50 transition-all duration-300;
+}
+
+/* 3. Logo Glow Effect */
+/* Apply this to the container of your logo image or text */
+.logo-container {
+  @apply flex items-center justify-center;
+  filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.3));
+}
+
+/* 4. "Vibrant Sky" Hero Section */
+.gradient-hero {
+  background: radial-gradient(circle at top right, #e0f2fe, transparent),
+              radial-gradient(circle at bottom left, #f5f3ff, transparent);
+  @apply bg-white;
+}
+
+/* 5. "Soft Petal" Cards */
+.gradient-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid rgba(241, 245, 249, 1);
+  @apply shadow-xl shadow-indigo-50/50 rounded-2xl p-6;
+}
+
+/* 6. Action Button (Indigo to Violet) */
+.gradient-button {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  @apply text-white font-semibold py-2 px-6 rounded-full 
+         shadow-lg shadow-indigo-200 transition-all 
+         hover:scale-105 hover:shadow-indigo-300 active:scale-95;
+}
+
+/* 7. Subtle "Mist" Footer */
+.gradient-footer {
+  background: linear-gradient(to bottom, transparent, #f1f5f9);
+  @apply pt-20 pb-10 border-t border-slate-100;
+}
+.gradient-navbar {
+  background: rgba(255, 255, 255, 0.75); /* Slight white tint */
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  @apply sticky top-0 z-50;
+}
+/* Product Card: Soft Pearl & Glass Look */
+.card-vibrant-product {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.8) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  @apply shadow-lg shadow-slate-200/40 transition-all duration-500 ease-out;
+}
+
+.card-vibrant-product:hover {
+  @apply -translate-y-3 shadow-2xl shadow-indigo-100/60;
+  border-color: rgba(99, 102, 241, 0.2);
+}
+
+/* Updated Vibrant Button for the Card */
+.btn-card-action {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  @apply text-white font-semibold shadow-md shadow-indigo-100 
+         hover:shadow-indigo-300 hover:brightness-110 active:scale-95 transition-all duration-200;
+}
